@@ -1,11 +1,9 @@
 export function Header() {
     return (
         <header>
-            <div>
-                <a>Bonelaria da Balsa</a>
-                <nav>
-                    <a href="/contato">Contato</a>
-                </nav>
+            <div className="flex justify-end gap-4 items-center mx-4">
+                <a>Perfil</a>
+                <a>Carrinho</a>
             </div>
         </header>
     )
