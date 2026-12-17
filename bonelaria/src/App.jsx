@@ -4,6 +4,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { RouterLayout } from './layouts/RouterLayout.jsx'
 import Home from './pages/Home.jsx';
 import './App.css'
 
@@ -11,11 +12,11 @@ function App() {
 
   return (
     <BrowserRouter>
-      <main>
-        <Routes>
+      <Routes>
+        <Route element={<RouterLayout />}>
           <Route path="/" element={<Home />} />
-        </Routes>
-      </main>
+        </Route>
+      </Routes>
     </BrowserRouter>
   )
 }
