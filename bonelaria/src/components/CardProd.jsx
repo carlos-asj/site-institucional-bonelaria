@@ -9,7 +9,7 @@ export function CardProd({ image, name, price }) {
     return (
         <Card className='group w-full max-w-56 cursor-pointer overflow-hidden'>
             <CardHeader className="p-0">
-                <div className="aspect-square w-full overflow-hidden bg-muted">
+                <div className="flex items-center justify-center w-full">
                     <img src={image} alt={name}
                     className='h-40 w-40 object-cover transition-transform duration-300 group-hover:scale-105'
                     />

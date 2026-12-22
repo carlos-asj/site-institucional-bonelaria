@@ -35,7 +35,7 @@ export function Prods() {
             <h1 className="font-bold mb-4 text-xl">
                 PRODUTOS
             </h1>
-            <div>
+            <div className="flex flex-col jusitfy-center">
                 <div className="mb-4">
                     <CategoryFilter
                         categories={categories}
@@ -44,10 +44,12 @@ export function Prods() {
                         countsByCategory={countsByCategory}
                     />
                 </div>
-                <SearchBar value={search} onChange={setSearch} />
+                <div className="">
+                    <SearchBar value={search} onChange={setSearch} />
+                </div>
             </div>
 
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-4 items-center justify-center">
                 {filteredProducts.map((prod) => (
                     <CardProd 
                         key={prod.id}

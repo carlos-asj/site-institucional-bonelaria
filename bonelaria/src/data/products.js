@@ -44,4 +44,18 @@ export const products = [
     externalCheckoutUrl: '',
     marketplaceUrl: '',
   },
+  {
+    id: 'panama-01',
+    slug: 'panama',
+    name: 'Chapéu Panamá',
+    category: 'chapéu',
+    price: 29.9,
+    featured: true,
+    available: true,
+    images: ['/images/panama.png'],
+    shortDescription: 'Chapéu estiloso e elegante para o verão.',
+    variants: [{ label: 'Claro', sku: 'CPN-BRN' }],
+    externalCheckoutUrl: '',
+    marketplaceUrl: '',
+  },
 ]
