@@ -36,12 +36,14 @@ export function Prods() {
                 PRODUTOS
             </h1>
             <div>
-                <CategoryFilter
-                    categories={categories}
-                    selectedCategory={selectedCategory}
-                    onSelectCategory={setSelectedCategory}
-                    countsByCategory={countsByCategory}
-                />
+                <div className="mb-4">
+                    <CategoryFilter
+                        categories={categories}
+                        selectedCategory={selectedCategory}
+                        onSelectCategory={setSelectedCategory}
+                        countsByCategory={countsByCategory}
+                    />
+                </div>
                 <SearchBar value={search} onChange={setSearch} />
             </div>
 
