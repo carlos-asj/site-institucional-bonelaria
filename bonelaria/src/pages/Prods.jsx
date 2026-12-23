@@ -49,13 +49,14 @@ export function Prods() {
                 </div>
             </div>
 
-            <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-4 items-center justify-center">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 items-center justify-center">
                 {filteredProducts.map((prod) => (
                     <CardProd 
                         key={prod.id}
-                        image={prod.images[0]}
+                        images={prod.images}
                         name={prod.name}
                         price={prod.price}
+                        variants={prod.variants}
                     />
                 ))}
             </div>

@@ -4,4 +4,5 @@ export const categories = [
   { id: 'pequena', label: 'Pequenas' },
   { id: 'tiracolo', label: 'Tiracolo' },
   { id: 'mochila', label: 'Mochilas' },
+  { id: 'chapeu', label: 'Chapéus' },
 ]
