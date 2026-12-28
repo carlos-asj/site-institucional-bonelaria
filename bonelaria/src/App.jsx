@@ -8,6 +8,7 @@ import { RouterLayout } from './layouts/RouterLayout.jsx'
 import Home from './pages/Home.jsx';
 import Prods from './pages/Prods.jsx';
 import './App.css'
+import { ProductDetail } from './pages/ProductDetail'
 
 function App() {
 
@@ -17,6 +18,7 @@ function App() {
         <Route element={<RouterLayout />}>
           <Route path="/" element={<Home />} />
           <Route path="/produtos" element={<Prods />} />
+          <Route path="/produtos/:slug" element={<ProductDetail />} />
         </Route>
       </Routes>
     </BrowserRouter>

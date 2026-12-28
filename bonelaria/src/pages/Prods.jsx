@@ -53,6 +53,7 @@ export function Prods() {
                 {filteredProducts.map((prod) => (
                     <CardProd 
                         key={prod.id}
+                        slug={prod.slug}
                         images={prod.images}
                         name={prod.name}
                         price={prod.price}
